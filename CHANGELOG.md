@@ -1,3 +1,9 @@
+# 1.1.2
+## 2026-12-07
+
+1. [](#new)
+    * Updated the bundled tracker script (v1.2.1): sites with heavy VPN/proxy or in-app browser traffic now resolve more visitor countries. No plugin-code changes beyond the tracker cache-bust.
+
 # 1.1.1
 ## 2026-09-16
 
