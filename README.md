@@ -5,7 +5,7 @@ Cookieless, privacy-friendly web analytics for [Grav CMS](https://getgrav.org). 
 - **No cookies, no consent banner.** MetriXs sets no cookies and stores no personal data or persistent identifiers, so no consent is required under the ePrivacy Directive / GDPR cookie rules.
 - **Opt-in, off by default.** Activating the plugin loads nothing and sends nothing. Tracking starts only after you paste your site API key and enable tracking.
 - **Automatic verification.** No DNS records, no theme editing: the plugin proves domain ownership to MetriXs itself.
-- **EU-hosted.** Data lives on MetriXs servers in Germany and never leaves the EU.
+- **EU-hosted.** Data is stored on MetriXs servers in Germany.
 - **Admin exclusion.** Users with admin access are excluded by default, so your own visits never pollute your stats. Regular logged-in users (members) are still tracked.
 - **AI traffic panel.** See visitors arriving from ChatGPT, Perplexity, Gemini and other AI assistants. Team, Pro and Agency plans add a GEO-readiness audit (can AI systems read your pages?) and a classic SEO audit on the Visibility tab.
 - **Security tab.** An audit of your site's HTTPS, security-header and cookie posture, plus a live feed of blocked bots.
@@ -49,7 +49,7 @@ Turn off **Enable tracking** to pause instantly. To disconnect the site entirely
 
 ## Privacy
 
-What MetriXs does **not** do: no cookies, no visitor IP storage (daily-rotating salted hash only), no cross-day visitor identification, no data outside the EU. Details: [metrixs.eu/data-policy](https://metrixs.eu/data-policy).
+What MetriXs does **not** do: no cookies, no visitor IP storage (daily-rotating salted hash only), no cross-day visitor identification. Details: [metrixs.eu/data-policy](https://metrixs.eu/data-policy).
 
 ## License
 
