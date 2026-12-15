@@ -1,3 +1,9 @@
+# 1.1.3
+## 2026-12-15
+
+1. [](#new)
+    * Clearer privacy wording: visitor data is stored on servers in Germany. Tracker cache-bust updated to v1.2.2. No other plugin-code changes.
+
 # 1.1.2
 ## 2026-12-07
 
