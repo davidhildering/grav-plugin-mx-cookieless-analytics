@@ -1,3 +1,11 @@
+# 1.1.4
+## 2026-12-28
+
+1. [](#new)
+    * Ask your visitors one short question at the right moment, such as "Is anything holding you back?" in the cart. Switch it on in your MetriXs dashboard, under Questions (Basic plan and up).
+2. [](#improved)
+    * The tracker script is now version 1.2.5, so returning visitors get the questions too.
+
 # 1.1.3
 ## 2026-12-15
 

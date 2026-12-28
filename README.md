@@ -11,6 +11,7 @@ Cookieless, privacy-friendly web analytics for [Grav CMS](https://getgrav.org). 
 - **Security tab.** An audit of your site's HTTPS, security-header and cookie posture, plus a live feed of blocked bots.
 - **MCP server.** Query your analytics read-only from Claude, ChatGPT, Gemini or Copilot: MetriXs ships a first-party MCP server at mcp.metrixs.eu.
 - **Custom funnels.** Build a conversion funnel from any pages and events, sequential, flexible or strict, with per-step drop-off and previous-period comparison (Basic plan and up).
+- **Questions to visitors.** Ask one short question at the right moment, such as "Is anything holding you back?" in the cart, answered with one tap (Basic plan and up).
 
 ## Installation
 
